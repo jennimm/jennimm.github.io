@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="index.js"></script>
 </head>
 <body>
 
@@ -64,7 +65,9 @@
   <div class="row">
     <div class="col-sm-3">
       <p>Some text..</p>
-      <img src="https://placehold.it/150x80?text=IMAGE" class="img-responsive" style="width:100%" alt="Image">
+      <img src="mindmap.png" class="img-responsive" style="width:100%" alt="Image" onclick="showProjectInfo()">
+      <span class="popuptext" id="myPopup">A Simple Popup!</span>
+      
     </div>
     <div class="col-sm-3"> 
       <p>Some text..</p>
