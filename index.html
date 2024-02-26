@@ -9,7 +9,7 @@
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
   <script src="index.js"></script>
 </head>
-<body>
+<body class="bg-dark">
 
 <nav class="navbar navbar-inverse">
   <div class="container-fluid">
@@ -61,28 +61,32 @@
   </div>
 </div><br>
 
+
 <div id="contact">
-  <div class="input-group mb-3 form-floating">
-    <span class="input-group-text" id="basic-addon1">@</span>
-    <input type="text" class="form-control" placeholder="Email" aria-label="Username" aria-describedby="basic-addon1">
-  </div>
+  <form class="row gx-3 gy-2 align-items-center">
 
-  <div class="input-group form-floating">
-    <span class="input-group-text">First and last name</span>
-    <input type="text" aria-label="First name" class="form-control">
-    <input type="text" aria-label="Last name" class="form-control">
-  </div>
-  
-  <div class="input-group">
-    <span class="input-group-text">Message</span>
-    <textarea class="form-control" aria-label="With textarea"></textarea>
-  </div>
+    <div class="input-group mb-3 form-floating row">
+      <span class="input-group-text" id="basic-addon1">@</span>
+      <input type="text" class="form-control" placeholder="Email" aria-label="Username" aria-describedby="basic-addon1">
+    </div>
 
-  <div class="form-floating">
-    <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
-    <label for="floatingTextarea2">Comments</label>
-  </div>
-</div><br><br>
+    <div class="input-group form-floating row">
+      <span class="input-group-text">First and last name</span>
+      <input type="text" aria-label="First name" class="form-control">
+      <input type="text" aria-label="Last name" class="form-control">
+    </div>
+
+    <div class="form-floating">
+      <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+      <label for="floatingTextarea2">Comments</label>
+    </div>
+
+    <div class="col-auto">
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </div>
+  </form>
+</div>
+<br><br>
 
 <footer class="container-fluid text-center">
   <p>Original template taken from Bootstrap</p>
