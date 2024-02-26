@@ -9,3 +9,9 @@ footer {
   background-color: #f2f2f2;
   padding: 25px;
 }
+
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
