@@ -16,6 +16,6 @@ container {
   justify-content: left;
 }
 
-.button {
+button {
   background-color: darkturquoise;
 }
