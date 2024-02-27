@@ -10,7 +10,7 @@ footer {
   padding: 25px;
 }
 
-container {
+.container {
   width: 50%;
   margin: 0 auto;
   justify-content: left;
@@ -32,7 +32,7 @@ section {
 
 .wrap:hover {
   background: linear-gradient(135deg,#6394ff 0%,#0a193b 100%);
-  color: white;
+  color: darkturquoise;
 }
 
 .ico-wrap {
