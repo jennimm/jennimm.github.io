@@ -64,9 +64,10 @@ h2 {
   font-weight: 700;
 }
 
-h1 {
+.h1 {
   background-color: darkcyan;
 }
+
 p {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
