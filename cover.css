@@ -10,28 +10,6 @@ footer {
   padding: 25px;
 }
 
-.button {
-  margin: 10;
-}
-
-div {
-  display: flex;
-  justify-content: space-between;
-}
-
-section {
-  display: inline-block;
-  margin: 0 1.5%;
-  width: 30%;
-}
-
-i {
-  display: inline-block;
-  height: 200px;
-  width: 200px;
-  background-color: darkcyan;
-}
-
 container {
   width: 50%;
   margin: 0 auto;
