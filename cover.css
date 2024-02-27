@@ -10,13 +10,6 @@ footer {
   padding: 25px;
 }
 
-.col{
-  background: #ff9b00;
-  padding: 4%;
-  border-top-left-radius: 0.5rem;
-  border-bottom-left-radius: 0.5rem;
-}
-
 container {
   width: 50%;
   margin: 0 auto;
