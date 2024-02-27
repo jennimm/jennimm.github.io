@@ -16,10 +16,6 @@ container {
   justify-content: left;
 }
 
-.container button {
-  background-color: darkturquoise;
-}
-
 section {
   padding-top: 4rem;
   padding-bottom: 5rem;
@@ -27,7 +23,7 @@ section {
 }
 .wrap {
   display: flex;
-  background: white;
+  background: darkturquoise;
   padding: 1rem 1rem 1rem 1rem;
   border-radius: 0.5rem;
   box-shadow: 7px 7px 30px -5px rgba(0,0,0,0.1);
