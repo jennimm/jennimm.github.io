@@ -19,6 +19,12 @@ div {
   justify-content: space-between;
 }
 
+section {
+  display: inline-block;
+  margin: 0 1.5%;
+  width: 30%;
+}
+
 i {
   display: inline-block;
   height: 200px;
