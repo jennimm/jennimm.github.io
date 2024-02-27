@@ -19,11 +19,11 @@ footer {
 section {
   padding-top: 4rem;
   padding-bottom: 5rem;
-  background-color: darkturquoise;
+  background-color: darkturquoise !important;
 }
 .wrap {
   display: flex;
-  background: darkturquoise;
+  background: darkturquoise !important;
   padding: 1rem 1rem 1rem 1rem;
   border-radius: 0.5rem;
   box-shadow: 7px 7px 30px -5px rgba(0,0,0,0.1);
@@ -40,8 +40,8 @@ section {
 }
 
 .mbr-iconfont {
-  font-size: 4.5rem !important;
-  color: #313131;
+  font-size: 8.5rem !important;
+  color: darkturquoise !important;
   margin: 1rem;
   padding-right: 1rem;
 }
