@@ -9,7 +9,7 @@ body {
 
 a {
   color: azure;
-  padding: 4rem;
+  padding: 30rem !important;
 }
 
 a:hover {
