@@ -4,12 +4,11 @@ body {
 
 .navbar {
   margin-bottom: 0;
-  border-radius: 4;
+  border-radius: 1;
 }
 
 a {
   color: azure;
-  padding: 30rem !important;
 }
 
 a:hover {
@@ -33,6 +32,7 @@ section {
   padding-top: 4rem;
   padding-bottom: 5rem;
 }
+
 .wrap {
   display: flex;
   background: teal;
