@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f7f1">
   <meta name="description" content="Selected software engineering, AI and academic projects by Jennifer Moulder."><title>Projects | Jennifer Moulder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="cover.css"><script src="site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="cover.css"><script src="site.js" defer></script><script src="scatter.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,38 +22,15 @@
     </section>
     <section class="project-tree-wrap" aria-label="Project tree">
       <div class="project-tree">
-        <svg class="tree-art" viewBox="0 0 1000 1050" role="img" aria-label="A naturally branching tree with an uneven, twisting trunk and fine curved limbs">
-          <defs><linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#654a33"/><stop offset=".42" stop-color="#98734f"/><stop offset=".72" stop-color="#79583c"/><stop offset="1" stop-color="#5f452f"/></linearGradient></defs>
-          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M480 1050 C452 974 497 912 472 842 C443 762 502 703 477 630 C449 552 505 493 480 419 C461 362 496 310 481 252 C474 219 481 185 475 151" stroke="url(#bark)" stroke-width="43"/>
-            <path d="M477 846 C430 790 390 779 346 732 C307 690 270 669 221 674 C181 679 150 663 125 636" stroke="#76583c" stroke-width="18"/>
-            <path d="M477 820 C532 771 564 758 610 715 C653 675 689 646 744 640 C795 635 827 609 851 574" stroke="#76583c" stroke-width="17"/>
-            <path d="M478 658 C422 610 391 572 357 524 C327 481 288 458 242 454 C199 450 173 427 158 393" stroke="#846344" stroke-width="15"/>
-            <path d="M484 628 C541 583 571 548 607 503 C641 459 681 441 724 445 C771 449 802 427 823 393" stroke="#846344" stroke-width="14"/>
-            <path d="M480 432 C438 389 417 354 403 312 C389 269 360 240 324 226 C288 212 266 187 256 156" stroke="#8d6a46" stroke-width="12"/>
-            <path d="M484 402 C526 364 548 330 566 286 C584 244 615 219 652 208 C691 196 713 169 723 139" stroke="#8d6a46" stroke-width="11"/>
-            <path d="M346 732 C315 713 289 712 260 724 C232 735 206 730 184 714 M221 674 C192 651 171 623 160 591 M125 636 C100 624 83 605 72 581 M242 454 C214 433 187 430 160 439 M158 393 C131 366 118 337 118 304" stroke="#987451" stroke-width="7"/>
-            <path d="M610 715 C640 697 672 697 700 710 C730 723 758 718 782 698 M744 640 C778 648 807 641 832 621 M851 574 C882 558 902 532 909 502 M724 445 C755 424 783 421 811 431 M823 393 C853 368 869 341 871 311" stroke="#987451" stroke-width="7"/>
-            <path d="M403 312 C388 278 366 256 337 245 M324 226 C300 204 284 177 282 147 M256 156 C232 131 204 118 174 119 M566 286 C581 251 603 230 633 218 M652 208 C675 182 690 154 688 125 M723 139 C748 114 779 101 811 105" stroke="#a17b52" stroke-width="6"/>
-            <path d="M477 846 C464 796 459 764 470 727 M480 658 C469 622 463 590 471 554 M480 432 C469 398 468 371 480 340" stroke="#b18a60" stroke-width="4" opacity=".7"/>
-          </g>
-          <g fill="#9dbb91" opacity=".17">
-            <path d="M65 292 C83 224 145 190 208 210 C266 229 277 286 244 333 C208 383 113 382 65 292Z"/>
-            <path d="M226 108 C268 50 351 52 392 97 C429 139 404 192 352 211 C293 231 226 180 226 108Z"/>
-            <path d="M622 99 C680 42 766 59 794 112 C822 164 779 213 718 214 C651 215 601 160 622 99Z"/>
-            <path d="M812 252 C856 193 938 201 966 260 C988 310 950 365 892 364 C830 364 788 310 812 252Z"/>
-          </g>
-        </svg>
+        <img class="tree-art" src="tree.svg" width="1200" height="1400" alt="A broad, spreading tree with a twisting trunk, forked limbs, leaves and roots">
         <div class="tree-leaves">
           <article class="project-leaf leaf-ai">
             <span class="leaf-category">AI &amp; engineering</span><h2>Agent Evaluation Framework</h2>
             <p>Built and own an agent evaluation framework and parallelisation tooling. Runs on every commit, has assessed 12+ agents and cut evaluation time from around three days to four hours.</p>
-            <a href="https://github.com/jennimm" target="_blank" rel="noreferrer">GitHub profile ↗</a>
           </article>
           <article class="project-leaf leaf-loops">
             <span class="leaf-category">AI automation</span><h2>On-call Loops &amp; SOP Automation</h2>
             <p>Developed loops and SOP-driven workflows to automate the handling of selected on-call ticket types, with human approval retained for consequential actions.</p>
-            <a href="https://github.com/jennimm" target="_blank" rel="noreferrer">GitHub profile ↗</a>
           </article>
           <article class="project-leaf leaf-profiles">
             <span class="leaf-category">Prime Video · Apple TV</span><h2>Profiles &amp; Launch Experience</h2>
