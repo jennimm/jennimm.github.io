@@ -22,3 +22,17 @@ h1,h2,h3{font-family:Manrope,sans-serif;color:#183b2b;line-height:1.15;letter-sp
 .hero-photo{width:min(39vw,390px);aspect-ratio:1/1;overflow:hidden;border-radius:46% 54% 48% 52% / 52% 42% 58% 48%;box-shadow:0 24px 65px rgba(31,65,43,.15);border:8px solid rgba(255,255,255,.72);transform:rotate(2deg)}.hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .project-tree{min-height:1050px}.tree-art{height:100%;inset:0}.tree-leaves{padding-top:2rem;grid-template-rows:repeat(3,minmax(260px,auto));gap:2rem 15%}.project-leaf{min-height:235px}.project-leaf:before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#8eaa83;box-shadow:0 0 0 7px rgba(142,170,131,.16);top:22px;left:22px}.project-leaf h2{padding-left:.8rem}.project-image{display:block;width:100%;height:92px;object-fit:contain;object-position:left center;margin:.5rem 0 .6rem;border-radius:12px;background:rgba(231,239,226,.65)}.transport-image{object-position:left center;max-width:160px;height:82px}
 @media(max-width:760px){.hero-photo{width:min(78vw,340px);margin:1rem auto 0}.project-tree{min-height:0}.tree-art{opacity:.3}.tree-leaves{grid-template-rows:none}.project-leaf{min-height:0}.project-image{height:100px}}
+
+/* Natural tree artwork (tree.svg): space for the crown above the cards and the roots below */
+.tree-art{display:block;object-fit:contain;object-position:50% 100%;pointer-events:none}
+@media(min-width:761px){.tree-leaves{padding-top:17rem;padding-bottom:13rem}}
+@media(max-width:760px){.tree-art{position:static;width:100%;height:auto;min-height:0;opacity:1}.tree-leaves{padding-top:1rem}}
+
+/* Scattered leaves (positions are set by scatter.js) */
+.project-tree .tree-leaves .project-leaf{transform:rotate(var(--tilt,0deg));border-radius:48px 6px 48px 6px}
+.project-tree .tree-leaves .project-leaf:nth-child(even){border-radius:6px 48px 6px 48px}
+.project-tree .tree-leaves .project-leaf:hover{z-index:2;transform:translateY(-5px)}
+.project-tree.is-scattered{min-height:0}
+.project-tree.is-scattered .tree-leaves{display:block;padding:0}
+.project-tree.is-scattered .tree-leaves .project-leaf{position:absolute;min-height:0;padding:1.5rem 1.6rem 1.4rem}
+@media(max-width:760px){.project-tree .tree-leaves .project-leaf{width:min(94%,460px);transform:translateX(var(--nudge,0px)) rotate(calc(var(--tilt,0deg)/3))}}
