@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="993" height="760" viewBox="0 0 993 760">
+<rect width="993" height="760" fill="#424950"/>
+<rect x="0" y="0" width="993" height="70" fill="#343a40"/>
+<text x="52" y="44" fill="#e9ecef" font-family="Arial,sans-serif" font-size="21" font-weight="bold">J M</text>
+<g font-family="Arial,sans-serif" font-size="16" fill="#35a6c8">
+<text x="650" y="43">Home</text><text x="725" y="43">About</text><text x="798" y="43">Projects</text>
+<text x="891" y="43" fill="#ffffff" font-weight="bold">Writing</text>
+</g>
+<rect x="886" y="57" width="58" height="3" fill="#27b5ad"/>
+<text x="92" y="174" fill="#37a9c9" font-family="Arial,sans-serif" font-size="44" font-weight="bold">Writing</text>
+<rect x="92" y="202" width="808" height="1" fill="#6c777f"/>
+<text x="92" y="250" fill="#f1f3f5" font-family="Arial,sans-serif" font-size="20">Articles, essays and shorter pieces exploring ideas and topics I'm interested in.</text>
+<rect x="92" y="310" width="808" height="250" rx="4" fill="#3b4249" stroke="#77838b" stroke-width="1.5"/>
+<text x="496" y="405" fill="#37a9c9" font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle">A work in progress</text>
+<text x="496" y="451" fill="#e3e7ea" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">There isn't anything here just yet.</text>
+<text x="496" y="480" fill="#e3e7ea" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">New writing will appear here as it is ready to share.</text>
+</svg>
