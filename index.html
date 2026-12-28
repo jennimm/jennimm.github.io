@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="cover.css">
   <script src="site.js" defer></script>
+  <script src="timeline.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -48,33 +49,54 @@
 
     <section class="section-wrap content-section" id="experience">
       <div class="section-heading"><p class="eyebrow">Experience &amp; background</p><h2>Experience</h2></div>
-      <div class="timeline-panel">
-        <h3>Career Timeline</h3>
-        <ol class="timeline">
-          <li><span class="timeline-marker" aria-hidden="true"></span><div>
-            <p class="timeline-title">Software Development Engineer II — Amazon Prime Video (iOS/tvOS)</p>
+      <ol class="journey">
+        <li class="journey-item">
+          <button class="journey-square" type="button" aria-controls="journey-1">
+            <span class="journey-year">2025 – Now</span><strong>SDE II</strong><span class="journey-org">Prime Video</span>
+            <span class="journey-teaser">Now AI Lead: how did a three-day agent evaluation shrink to four hours?</span>
+          </button>
+          <div class="journey-detail" id="journey-1">
+            <h3>Software Development Engineer II — Amazon Prime Video (iOS/tvOS)</h3>
             <p class="timeline-date">Jan 2025 – Present · London · Promoted to SDE II in July 2026</p>
             <p>Deliver customer-facing iOS and tvOS features, contribute to CI/CD and release processes, and take part in monthly on-call rotations supporting live events and services used by more than 8M customers.</p>
             <p>Appointed team AI Lead, where I built and own an AI agent evaluation framework and parallelisation tool. It reduced evaluation runs from around three days to four hours, runs on every commit, and has been used to assess more than 12 agents. I am also leading agentic on-call automation, with human approval retained as a final gate.</p>
             <p>Created runbooks, dashboards and monitoring improvements that helped reduce the team's ticket queue by 35%. Led four engineers through a full re-architecture and the new Profiles/Launch experience; contributed to codebase modernisation, Channel Bundle support (a feature generating more than $5M in revenue), EAA accessibility work, and the Prime Video Mac full-screen and resize experience.</p>
-          </div></li>
-          <li><span class="timeline-marker" aria-hidden="true"></span><div>
-            <p class="timeline-title">Software Development Engineer — Amazon (React &amp; Java)</p>
+          </div>
+        </li>
+        <li class="journey-item">
+          <button class="journey-square" type="button" aria-controls="journey-2">
+            <span class="journey-year">2024</span><strong>SDE</strong><span class="journey-org">Amazon</span>
+            <span class="journey-teaser">Building for around 500,000 customers.</span>
+          </button>
+          <div class="journey-detail" id="journey-2">
+            <h3>Software Development Engineer — Amazon (React &amp; Java)</h3>
             <p class="timeline-date">Apr 2024 – Dec 2024</p>
             <p>Designed, tested and developed features for an internal enterprise application serving around 500,000 customers, collaborating with product managers, designers and engineers.</p>
-          </div></li>
-          <li><span class="timeline-marker" aria-hidden="true"></span><div>
-            <p class="timeline-title">Software Engineering Intern — Amazon Prime Video (iOS)</p>
+          </div>
+        </li>
+        <li class="journey-item">
+          <button class="journey-square" type="button" aria-controls="journey-3">
+            <span class="journey-year">2022</span><strong>Intern</strong><span class="journey-org">Prime Video</span>
+            <span class="journey-teaser">SwiftUI or UIKit? Where I began weighing them up.</span>
+          </button>
+          <div class="journey-detail" id="journey-3">
+            <h3>Software Engineering Intern — Amazon Prime Video (iOS)</h3>
             <p class="timeline-date">Jun 2022 – Sep 2022</p>
             <p>Worked on the Prime Video iOS app, developing customer-facing features while learning Swift, SwiftUI and Objective-C. Took part in code reviews and Git workflows, and presented findings to stakeholders and senior management.</p>
-          </div></li>
-          <li><span class="timeline-marker" aria-hidden="true"></span><div>
-            <p class="timeline-title">BSc (Hons) Computer Science — Durham University</p>
+          </div>
+        </li>
+        <li class="journey-item">
+          <button class="journey-square" type="button" aria-controls="journey-4">
+            <span class="journey-year">2020 – 2023</span><strong>BSc Computer Science</strong><span class="journey-org">Durham University</span>
+            <span class="journey-teaser">Could AI feedback help you map out ideas?</span>
+          </button>
+          <div class="journey-detail" id="journey-4">
+            <h3>BSc (Hons) Computer Science — Durham University</h3>
             <p class="timeline-date">Sep 2020 – Jun 2023 · First Class Honours</p>
             <p>Studied computer science, including artificial intelligence and deep learning. Dissertation explored adaptive feedback in concept-mapping software: a SwiftUI application with an AI feedback system, evaluated through a scientific study presented to the Durham Computer Science Department.</p>
-          </div></li>
-        </ol>
-      </div>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="section-wrap content-section contact-section" id="contact">
