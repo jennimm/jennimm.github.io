@@ -74,3 +74,14 @@ h1,h2,h3{font-family:Manrope,sans-serif;color:#183b2b;line-height:1.15;letter-sp
 }
 .journey-teaser{margin-top:.45rem;padding-top:.6rem;border-top:1px solid var(--line);font-size:.86rem;font-style:italic;line-height:1.45;color:var(--forest);transition:opacity .25s}
 .journey-square:hover .journey-teaser,.journey-item.is-open .journey-teaser{opacity:0}
+
+/* Combined contact section */
+.contact-intro{margin-bottom:1.5rem;color:var(--muted)}
+.contact-grid{max-width:750px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.contact-grid{grid-template-columns:1fr}}
+.ai-copy{max-width:760px;color:var(--muted);font-size:1.05rem;line-height:1.8}.ai-copy strong{color:var(--forest)}
+.ai-stats{list-style:none;margin:0 0 2rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.ai-stats li{padding:1.3rem;border:1px solid #d3e0cd;border-radius:18px;background:#fff}
+.ai-stats strong{display:block;margin-bottom:.3rem;font-family:Manrope,sans-serif;font-size:1.35rem;color:var(--forest)}
+.ai-stats span{display:block;font-size:.88rem;line-height:1.5;color:var(--muted)}
+@media(max-width:700px){.ai-stats{grid-template-columns:1fr}}
